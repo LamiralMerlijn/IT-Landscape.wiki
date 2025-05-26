@@ -9,7 +9,7 @@ een paar voorbeelden zijn Teams, Trello, Zoom, etc. Vroeger hadden we bijvoorlbe
 Dit waren dus een aantal voorbeelden van digitalworkspaces. Deze worden zeer veel gebruikt op de werkplek. Zeker sinds corona word er veel van thuis uit gewerkt en worden deze dus meer gebruikt.
 
 hiervoor moesten we een opdracht maken in de les.
-De opdracht bestond uit een aantal stappen.
+Deze opdracht bestond uit een aantal stappen.
 
 * Eerst moesten we account aanmaken op linkdin
 * 
