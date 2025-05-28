@@ -8,13 +8,9 @@ Er zijn verschillende collaboratie tools of manieren om via her internet contact
 een paar voorbeelden zijn Teams, Trello, Zoom, etc. Vroeger hadden we bijvoorlbeeld nog Skype maar de IT wereld is iets dat continue veranderd.
 Dit waren dus een aantal voorbeelden van digitalworkspaces. Deze worden zeer veel gebruikt op de werkplek. Zeker sinds corona word er veel van thuis uit gewerkt en worden deze dus veel meer gebruikt.
 
-Hiervoor moesten we een opdracht maken in de les.
-Deze opdracht bestond uit een aantal stappen.
+Er zijn veel verschillende types zoals voor communicatie, fil management, project management,...
 
-* Eerst moesten we account aanmaken op linkdin
-* 
-* 
-* 
-* 
+Github is hier ook een van en hier maak ik dus mijn opdracht voor IT-Landscape met behulp van mijn kanbanboard.
+
 
 
