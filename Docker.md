@@ -20,9 +20,17 @@ stap 3: Proficiat je hebt de docker installer geïnstalleerd! Wacht nu even tot 
 
 stap 4: De stappen van de installer kunnen voor sommige mensen afschrikkend zijn dus laat alles op default en als je wil kan je deze later aanpassen in je instellingen.
 
-stap 5: Je bent klaar om aan de slag te gaan met docker!
+stap 5: Je bent klaar om aan de slag te gaan met docker! Ik raad ook aan om de 101 tutorial van docker te volgen, deze legt nog eens goed uit hoe je te werk gaat.
 ![image](https://github.com/user-attachments/assets/95efd2e8-4bf3-471c-af8f-230cc89c3a53)
 
 
-Nu dat docker op je computer staat kan je beginnen met het ontdekken van alle soorten snufjes dat docker je toe laat.
+Nu dat docker op je computer staat kan je beginnen met het ontdekken van Docker.
+Er zijn een aantal commando's die je leven heel het wat gemakkelijker gaan maken als je veel te werk gaat met docker.
+
+Hier zijn een aantal voorbeelden:
+
+* 
+* 
+* 
+* 
 
