@@ -14,4 +14,9 @@ stap 2: Je bent op de site van docker geraakt en nu krijg je 2 keuzes. Start de 
 ![Screenshot 2025-05-28 162231](https://github.com/user-attachments/assets/d08162f9-4b9f-4e46-ae92-37be9d03c43f)
 
 
-stap 3: Proficiat je hebt de docker installer geïnstalleerd! Wacht nu even tot de download gedaan is en volg de Installer.
+stap 3: Proficiat je hebt de docker installer geïnstalleerd! Wacht nu even tot de download gedaan is en volg de installer.
+![Screenshot 2025-05-28 163034](https://github.com/user-attachments/assets/bff8e2c2-09e5-4923-9ea4-e76715315035)
+
+
+stap 4: De stappen van de installer kunnen voor sommige mensen afschrikkend zijn dus laat alles op default en als je wil kan je deze later aanpassen in je instellingen.
+![image](https://github.com/user-attachments/assets/95efd2e8-4bf3-471c-af8f-230cc89c3a53)
