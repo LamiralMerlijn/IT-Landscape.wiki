@@ -7,3 +7,11 @@ Containerization wilt zeggen dat je programma's laat draaien in een container op
 
 nu ga ik je laten zien hoe je docker installeert op je apparaat.
 
+Stap 1: Eerst en vooral zoek je op 'docker install'. hier ga je een paar links tegenkomen en dak druk je op deze.
+![Screenshot 2025-05-28 161911](https://github.com/user-attachments/assets/97f41b04-24c0-4e1f-b10f-ccd842703425)
+
+stap 2: Je bent op de site van docker geraakt en nu krijg je 2 keuzes. Start de tutorial van docker zelf en installeer het zo. Of je volgt mijn tutorial en dan kies je 'Download Docker Desktop'. Als je op windows zit kies je deze.
+![Screenshot 2025-05-28 162231](https://github.com/user-attachments/assets/d08162f9-4b9f-4e46-ae92-37be9d03c43f)
+
+
+stap 3: Proficiat je hebt de docker installer geïnstalleerd! Wacht nu even tot de download gedaan is en volg de Installer.
