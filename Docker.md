@@ -1,4 +1,4 @@
-In dit hoofdstuck hebben we nieuwe tool die we onder de microscoop gaan bekijken.
+In dit hoofdstuk hebben we nieuwe tool die we onder de microscoop gaan bekijken.
 
 Deze tool heet docker. Docker heeft ons geleerd hoe we met containers en images kunnen werken.
 Eerst en vooral zou ik het willen hebben over de containers van docker of anders gezegd, containerization.
@@ -19,4 +19,10 @@ stap 3: Proficiat je hebt de docker installer geïnstalleerd! Wacht nu even tot 
 
 
 stap 4: De stappen van de installer kunnen voor sommige mensen afschrikkend zijn dus laat alles op default en als je wil kan je deze later aanpassen in je instellingen.
+
+stap 5: Je bent klaar om aan de slag te gaan met docker!
 ![image](https://github.com/user-attachments/assets/95efd2e8-4bf3-471c-af8f-230cc89c3a53)
+
+
+Nu dat docker op je computer staat kan je beginnen met het ontdekken van alle soorten snufjes dat docker je toe laat.
+
