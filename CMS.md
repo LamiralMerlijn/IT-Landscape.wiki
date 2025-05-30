@@ -1,1 +1,34 @@
-CMS
+Content Management Systems
+
+Ik heb gekozen om Wordpress te gebruiken als CMS. Wordpress is een van de populairste CMS programma's, 43,1% van alle websites (Volgens w3techs.com). In mijn hoofd kon dit dus geen slechte app zijn en moest het uittesten. Naar mijn mening vind ik dat Wordpress gemakkelijk te begrijpen is en dus ook door iedereen geruikt kan worden.
+Als je al ervaren bent met html kan dit hier ook gebruikt worden. Het is een open source programma wat betekend dat de community heel veel plugins heeft gemaakt en zo kun je dus ook heel snel een website creeën voor jouw specifieke nood.
+
+Ook een paar voorbeelden van website's die gemaakt zijn met wordpress:
+
+* Sony Music
+* Harvard University 
+* Mercedes-Benz
+
+Nu moesten we voor school een CV maken met een CMS app en ik koos Wordpress. Ik laat jullie stap voor stap zien hoe ik hiermee ben tewerk gegaan.
+
+Eerst en vooral moesten we dit doen via Docker.
+Ik zocht op Wordpress en mysql in de Docker Hub en heb deze allebij gestart.
+
+![Screenshot 2025-05-30 153834](https://github.com/user-attachments/assets/c61fa557-caa2-49c8-8498-6c6733541046)
+
+Als je dit start worden automatisch de images en containers aangemaakt.
+
+![Screenshot 2025-05-30 153940](https://github.com/user-attachments/assets/afa1797a-a492-42d9-b780-fd24ca64393b)
+
+![Screenshot 2025-05-30 154011](https://github.com/user-attachments/assets/3ff3f8d0-f46a-4bfe-9020-5a7691a11ce9)
+
+wat je nu ook best doet is er voor zorgen dat op de Docker compose file de juiste info staat. Dit zorgt er voor dat je Data base verbonden word met wordpress
+
+Er was wel een klein probleem. Nu hebben we 2 verschillende containers die apart aan het werken zijn. Deze 2 moeten gelinkt worden zodat Wordpress kan werken. Er zijn nog een paar handige commando's die ik hiervoor gebruikt heb. Dit was 'docker network create my-network'
+
+Je hebt een docker netwerk aangemaakt. Nu moet je de bijde containers op hetzelfde netwerk zetten.
+Dat doe je met dit commando:
+'docker network connect my-network your-wordpress-container-name'
+'docker network connect my-network your-mysql-container-name' 
+
+
