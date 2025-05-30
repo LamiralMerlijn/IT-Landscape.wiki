@@ -39,5 +39,16 @@ Nu Dat alles klaar is aan de Docker kant kan je naar de localhost gaan.
 Volg de stappen van Wordpress en je kan beginnen aan je website!
 ![Screenshot 2025-05-30 160647](https://github.com/user-attachments/assets/7748a5e7-41cc-4ded-985b-100dac45241e)
 
+Ik heb mijn CV gemaakt met post maar dit gaat ook met pages
+![Screenshot 2025-05-30 190426](https://github.com/user-attachments/assets/aa7e4522-b58b-4752-80bd-2b3f1afea869)
 
+Er zijn veel templates of je kan zelf van 0 beginnen en dat is wat ik gedaan heb. Ik hou van een simpel design.
+Dat is dus ook hoe ik hem gemaakt heb.
+
+In mijn mening vond ik de simpele seperator heel mooi en het doet perfect wat het zegt. hier is een voorbeeld.
+![Screenshot 2025-05-30 190912](https://github.com/user-attachments/assets/d2c64977-cfcc-4bb7-8480-b95ddd4f3b76)
+
+
+Dit is mijn CV:
+![Screenshot 2025-05-30 174115](https://github.com/user-attachments/assets/c2194097-f359-4dc8-84aa-bdba776dba64)
 
