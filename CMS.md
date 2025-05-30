@@ -23,6 +23,9 @@ Als je dit start worden automatisch de images en containers aangemaakt.
 ![Screenshot 2025-05-30 154011](https://github.com/user-attachments/assets/3ff3f8d0-f46a-4bfe-9020-5a7691a11ce9)
 
 wat je nu ook best doet is er voor zorgen dat op de Docker compose file de juiste info staat. Dit zorgt er voor dat je Data base verbonden word met wordpress
+Dit heb ik gedaan met dit commando:
+
+docker run -d --name mysqlWordpress --network my-network -e MYSQL_ROOT_PASSWORD=somepassword -e MYSQL_DATABASE=exampledb -e MYSQL_USER=exampleuser -e MYSQL_PASSWORD=examplepass mysql:8.0
 
 Er was wel een klein probleem. Nu hebben we 2 verschillende containers die apart aan het werken zijn. Deze 2 moeten gelinkt worden zodat Wordpress kan werken. Er zijn nog een paar handige commando's die ik hiervoor gebruikt heb. Dit was 'docker network create my-network'
 
