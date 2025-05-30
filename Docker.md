@@ -42,9 +42,10 @@ In een image staat alle nodige code om een een container te maken. Dit bevat ook
 hiervoor heb je dan zeker en vast je Dockerfile nodig maar ook je json file en een index.js.
 Eens dit in orde is kan je 'Docker build -t imgnaam .' uitvoeren en je image is gemaakt.
 ![Screenshot 2025-05-30 121814](https://github.com/user-attachments/assets/f6b00e99-6984-44c8-a7a1-02727d3ee00b)
-Als dit in orde is voer je het volgende commando uit om te zien of je image werkt: 
-'docker run -p 3000:3000 imgnaam'
-![Screenshot 2025-05-30 121830](https://github.com/user-attachments/assets/2663564c-8714-4251-a32d-3dcff48569b1)
+
 
 3: Docker Container.
 De container kan je zien als de package waar de image in zit. Deze heeft dus ook de code van de image.
+nadat je een img hebt aangemaakt kan je dit commanodo uitvoeren om een container aan te maken.
+'docker run -p 3000:3000 imgnaam'
+![Screenshot 2025-05-30 121830](https://github.com/user-attachments/assets/2663564c-8714-4251-a32d-3dcff48569b1)
