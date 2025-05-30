@@ -50,3 +50,25 @@ nadat je een img hebt aangemaakt kan je dit commando uitvoeren om een container 
 'docker run -p 3000:3000 imgnaam'
 
 ![Screenshot 2025-05-30 121830](https://github.com/user-attachments/assets/2663564c-8714-4251-a32d-3dcff48569b1)
+
+Nu we een basic image en container kunnen maken ga ik jullie utleggen wat docker compose is en hoe het werkt.
+
+Docker compose is een tool dat er voor zorgt dat je verschillende containers tegelijk kunt laten draaien met een YML file. In deze file kan je schrijven hoeveel en welke containers je wilt runnen en hetzelfde geld voor de images. Dit kan handig zijn om verschillende services te gelijk te runnen of juist niet.
+
+Dit kan bevoorbeeld handig zijn als je wilt werken met 1 of verschillende databases in je programma.
+
+hier is een voorbeeld van een docker compose file in VS code:
+![Screenshot 2025-05-30 151414](https://github.com/user-attachments/assets/b2054de4-39b4-422f-8d25-7c33303c55d7)
+
+* De services zorgen er voor dat de nodige containers er zijn voor je app.
+* De build bouwt de nodige images voor je app in de juiste directory.µ
+* De enviroment zorgt er voor dat de app weet waar hij moet verbinden met de mongo database
+* De Depends_on vertelt dat eerst de database moet gestart worden voor de app.
+Dit wil zeggen dat de site altijd eerst toegang heeft aan de database voor deze start.
+* De mongo:/image: ik heb niet zelf de mongoDB image gemaakt dus haal ik deze van de docker hub en zorg ik dat ik de laatste versie heb.
+* De ports: zorgen ervoor dat de data base kan verbonden worden met andere app's.
+
+
+
+
+
