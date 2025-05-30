@@ -46,6 +46,7 @@ Eens dit in orde is kan je 'Docker build -t imgnaam .' uitvoeren en je image is 
 
 3: Docker Container.
 De container kan je zien als de package waar de image in zit. Deze heeft dus ook de code van de image.
-nadat je een img hebt aangemaakt kan je dit commanodo uitvoeren om een container aan te maken.
+nadat je een img hebt aangemaakt kan je dit commando uitvoeren om een container aan te maken.
 'docker run -p 3000:3000 imgnaam'
+
 ![Screenshot 2025-05-30 121830](https://github.com/user-attachments/assets/2663564c-8714-4251-a32d-3dcff48569b1)
