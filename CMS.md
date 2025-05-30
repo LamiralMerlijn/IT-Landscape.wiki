@@ -29,9 +29,15 @@ docker run -d --name mysqlWordpress --network my-network -e MYSQL_ROOT_PASSWORD=
 
 Er was wel een klein probleem. Nu hebben we 2 verschillende containers die apart aan het werken zijn. Deze 2 moeten gelinkt worden zodat Wordpress kan werken. Er zijn nog een paar handige commando's die ik hiervoor gebruikt heb. Dit was 'docker network create my-network'
 
-Je hebt een docker netwerk aangemaakt. Nu moet je de bijde containers op hetzelfde netwerk zetten.
+Je hebt een docker netwerk aangemaakt. Nu moet je de beide containers op hetzelfde netwerk zetten.
 Dat doe je met dit commando:
 'docker network connect my-network your-wordpress-container-name'
 'docker network connect my-network your-mysql-container-name' 
+
+Nu Dat alles klaar is aan de Docker kant kan je naar de localhost gaan.
+
+Volg de stappen van Wordpress en je kan beginnen aan je website!
+![Screenshot 2025-05-30 160647](https://github.com/user-attachments/assets/7748a5e7-41cc-4ded-985b-100dac45241e)
+
 
 
