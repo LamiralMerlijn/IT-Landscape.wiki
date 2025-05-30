@@ -46,7 +46,7 @@ Er zijn veel templates of je kan zelf van 0 beginnen en dat is wat ik gedaan heb
 Dat is dus ook hoe ik hem gemaakt heb.
 
 In mijn mening vond ik de simpele seperator heel mooi en het doet perfect wat het zegt. hier is een voorbeeld.
-![Screenshot 2025-05-30 190912](https://github.com/user-attachments/assets/d2c64977-cfcc-4bb7-8480-b95ddd4f3b76)
+![Screenshot 2025-05-30 190912](https://github.com/user-attachments/assets/d1e33797-5d45-4af2-9a46-bfa60977715b)
 
 
 Dit is mijn CV:
