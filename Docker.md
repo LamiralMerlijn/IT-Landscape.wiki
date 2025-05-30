@@ -34,7 +34,7 @@ Voor we beginnen aan docker zou ik nog de 3 belangrijkste delen van docker uitle
 1: Dockerfile.
 Een dockerfile is een tekstbestand waar al de nodige code staat om een Docker image te creeën zodat deze ook kan gaan runnen in een container.
 Ik heb dit gedaan met VS Code.
-![Screenshot 2025-05-30 121452](https://github.com/user-attachments/assets/a961322d-35d0-446a-a46c-23eecf0938e7)
+![Screenshot 2025-05-30 122247](https://github.com/user-attachments/assets/483f5154-5c65-4bbd-905a-7908c2025831)
 
 
 2: Docker image.
