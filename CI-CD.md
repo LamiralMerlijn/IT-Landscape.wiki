@@ -35,5 +35,6 @@ ja kan ook van de hub zoals in docker zelf een workflow downloaden.
 
 Als deze file correct is zou normaal je workflow gestart moeten worden vanaf het punt dat je de main.yml file hebt gecommit.
 jammer genoeg wilt het bij mij niet werken. Er is een probleem met mijn dockerfile en heb niet kunnen vinden wat de oorzaak is.
+https://github.com/LamiralMerlijn/cicd-app.git
 
 
