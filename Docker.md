@@ -7,9 +7,9 @@ Containerization wilt zeggen dat je programma's laat draaien in een container op
 
 
 
-nu ga ik je laten zien hoe je docker installeert op je apparaat.
+Nu ga ik je laten zien hoe je docker installeert op je apparaat.
 
-Stap 1: Eerst en vooral zoek je op 'docker install'. hier ga je een paar links tegenkomen en dak druk je op deze.
+Stap 1: Eerst en vooral zoek je op 'docker install'. Hier ga je een paar links tegenkomen en dak druk je op deze.
 ![Screenshot 2025-05-28 161911](https://github.com/user-attachments/assets/97f41b04-24c0-4e1f-b10f-ccd842703425)
 
 Stap 2: Je bent op de site van docker geraakt en nu krijg je 2 keuzes. Start de tutorial van docker zelf en installeer het zo. Of je volgt mijn tutorial en dan kies je 'Download Docker Desktop'. Als je op windows zit kies je deze.
@@ -39,7 +39,7 @@ Ik heb dit gedaan met VS Code.
 
 2: Docker image.
 In een image staat alle nodige code om een een container te maken. Dit bevat ook de nodige code om de app in de container te laten werken.
-hiervoor heb je dan zeker en vast je Dockerfile nodig maar ook je json file en een index.js.
+Hiervoor heb je dan zeker en vast je Dockerfile nodig maar ook je json file en een index.js.
 Eens dit in orde is kan je 'Docker build -t imgnaam .' uitvoeren en je image is gemaakt.
 ![Screenshot 2025-05-30 121814](https://github.com/user-attachments/assets/f6b00e99-6984-44c8-a7a1-02727d3ee00b)
 
@@ -61,8 +61,8 @@ hier is een voorbeeld van een docker compose file in VS code:
 ![Screenshot 2025-05-30 151414](https://github.com/user-attachments/assets/b2054de4-39b4-422f-8d25-7c33303c55d7)
 
 * De services zorgen er voor dat de nodige containers er zijn voor je app.
-* De build bouwt de nodige images voor je app in de juiste directory.µ
-* De enviroment zorgt er voor dat de app weet waar hij moet verbinden met de mongo database
+* De build bouwt de nodige images voor je app in de juiste directory.
+* De enviroment zorgt er voor dat de app weet waar hij moet verbinden met de mongo database.
 * De Depends_on vertelt dat eerst de database moet gestart worden voor de app.
 Dit wil zeggen dat de site altijd eerst toegang heeft aan de database voor deze start.
 * De mongo:/image: ik heb niet zelf de mongoDB image gemaakt dus haal ik deze van de docker hub en zorg ik dat ik de laatste versie heb.
