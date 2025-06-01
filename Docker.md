@@ -71,6 +71,8 @@ Dit wil zeggen dat de site altijd eerst toegang heeft aan de database voor deze 
 
 
 source:https://docs.docker.com/compose/
+
 source:https://spacelift.io/blog/docker-compose
 
+source:https://docs.docker.com/get-started/docker_cheatsheet.pdf
 
