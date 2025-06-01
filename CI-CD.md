@@ -31,5 +31,5 @@ Top! nu zit het in je Github repo en kan je beginnen aan de workflows.
 Ik heb hier De main.yml file file aangemaakt door op creeër je eigen workflow te drukken.
 ja kan ook van de hub zoals in docker zelf een workflow downloaden.
 
-Als deze file correct is zou noraam je workflow gestrat moeten worden vanaf het punt dat je de main.yml file hebt gecommit.
+Als deze file correct is zou normaal je workflow gestart moeten worden vanaf het punt dat je de main.yml file hebt gecommit.
 
