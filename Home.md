@@ -1,6 +1,6 @@
 Welkom bij mijn eindopdracht van IT-Landscape.
 
-Hier ga ik het hebben over interresante tools en weetjes die nuttig zijn in de wereld van de IT.
+Hier ga ik het hebben over interresante tools en weetjes die nuttig zijn in de wereld van de IT en de nodige documentatie van de verchillende opdrachten die we gekregen hebben.
 Relax en veel plezier met het lezen van mijn wiki!
 
 
