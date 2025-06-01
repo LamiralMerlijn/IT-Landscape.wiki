@@ -7,6 +7,7 @@ Eerst ga ik wat dieper in gaan op continuous integration.
 developers gaan samen coderen en regelmatig code pushen naar een reposetory. Elke push gaat dan door een geautomatiseerd systeem om dan bevoorbeeld de docker images aan te maken of voor andere redenen zoals voor testing kan dit heel handig zijn.
 
 Als dit succesvol verloopt gaat de code dan door naar continuous delivery. Dit gaat dan een andere enviroment zijn. Bijvoorbeeld een live enviroment want de code is al door de testing fase gegaan.
+CI/CD gebruiken is dus heel voordelig voor bedrijven om hun werk efficienter en netjes te beheren.
 
 ![image](https://github.com/user-attachments/assets/f98af064-ecda-482c-bcbd-b320c9baabf7)
 
