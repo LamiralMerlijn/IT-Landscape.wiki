@@ -16,7 +16,7 @@ Dit is niet het gemakkelijkste. Zorg er vooral voor dat je nauwkeurig werkt.
 Eerst en vooral heb ik een start app gedownload om het process wat makkelijker te maken. Ik raad aan om een goede tutorial op Youtube te vinden om je hier in te begeleiden.
 hier is een voorbeeld app met alle nodige files. 
 
-![Screenshot 2025-06-01 105051](https://github.com/user-attachments/assets/1f274168-67cd-43a7-8b4c-0f340fd86192)
+![Screenshot 2025-06-01 125711](https://github.com/user-attachments/assets/3c542243-d886-478b-abdd-7c303d66b483)
 
 Als je dit hebt kan je het gaan linken met je github repo. Eerst maak je een local repo aan in VS Code met 'git init'
 Dit is gemaakt, maak dan een repo aan in github zelf en link deze 2 mert elkaar. gebruik het commando: 'git remote add origin je-link-naar-gitrepo'
@@ -26,5 +26,10 @@ hierna het commando: 'git push -u origin main'
 
 Top! nu zit het in je Github repo en kan je beginnen aan de workflows.
 
+![Screenshot 2025-06-01 125557](https://github.com/user-attachments/assets/959d56a1-8ec9-43e9-aee1-705fd126a976)
 
+Ik heb hier De main.yml file file aangemaakt door op creeër je eigen workflow te drukken.
+ja kan ook van de hub zoals in docker zelf een workflow downloaden.
+
+Als deze file correct is zou noraam je workflow gestrat moeten worden vanaf het punt dat je de main.yml file hebt gecommit.
 
